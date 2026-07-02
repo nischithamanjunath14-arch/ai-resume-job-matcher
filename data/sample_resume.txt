@@ -1,0 +1,6 @@
+Python
+Machine Learning
+NLP
+SQL
+Data Analysis
+Deep Learning
